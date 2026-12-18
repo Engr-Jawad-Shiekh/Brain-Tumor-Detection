@@ -1,0 +1,25 @@
+# Virtual environments
+.tf_env/
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE / Jupyter metadata
+.idea/
+.vscode/
+.ipynb_checkpoints/
+
+# Runtime user uploads (not needed in repo)
+static/uploads/
+
+# OS / misc
+.DS_Store
+Thumbs.db
+*.log
+.env
+.vercel/
